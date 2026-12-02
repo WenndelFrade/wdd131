@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    margin: 0;
+    padding: 10px;
+}
+
+header, footer {
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: #1B365D;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+form {
+    max-width: 400px;
+    margin: 15px auto;
+    background-color: #e0e6ed;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+}
+
+legend {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+form h2 {
+    font-size: 0.9rem;
+    font-weight: normal;
+    font-style: italic;
+    margin: 0 0 8px 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #cccccc;
+    background-color: #ffffff;
+}
+
+.estrelas {
+    display: flex;
+    justify-content: space-between;
+}
+
+.estrelas label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    background-color: #1B365D;
+    color: #fff;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.confirmacao {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #1B365D;
+}
