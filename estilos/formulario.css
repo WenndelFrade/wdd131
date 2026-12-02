@@ -1,3 +1,8 @@
+
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     background-color: #ffffff;
@@ -96,4 +101,18 @@ input[type="submit"] {
     margin-top: 20px;
     font-size: 1.2rem;
     color: #1B365D;
+}
+
+@media (min-width: 600px) {
+    header, footer, form, .confirmacao {
+        max-width: 550px;
+    }
+
+    form {
+        padding: 25px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
 }
