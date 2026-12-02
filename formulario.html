@@ -16,9 +16,9 @@
     <main>
         <form method="GET" action="avaliacao.html" class="formulario">
             <fieldset>
-                <label for="produto">Nome do Produto:
+                <label for="produto">Nome do Produto: <span class="produto">*</span>
                     <select name="produto" id="produto" required>
-                        <option value="" disabled selected>Selecione um Produto...</option>
+                    <option value="" disabled selected>Selecione um Produto...</option>
                     </select>
                 </label>
             </fieldset>
@@ -35,8 +35,10 @@
             </fieldset>
 
             <fieldset>
-                <legend>Data de Instalação</legend>
-                <label for="data"><input type="date" name="data" id="data" required></label>
+                <legend>Data de Instalação <span class="obrigatorio">*</span></legend>
+            <label for="data">
+            <input type="date" name="data" id="data" aria-label="Data de Instalação" required>
+            </label>
             </fieldset>
 
             <fieldset>
@@ -47,15 +49,19 @@
                 <label for="desempenho"><input type="checkbox" name="desempenho" value="sim" id="desempenho"> Desempenho</label>
                 <label for="design"><input type="checkbox" name="design" value="sim" id="design"> Design</label>
             </fieldset>
-            
+
             <fieldset>
                 <legend>Avaliação Escrita (opcional)</legend>
-                <label for="comentario"><textarea name="comentario" id="comentario" rows="4" cols="50"></textarea></label>
+                <label for="comentario">
+                    <textarea name="comentario" id="comentario" rows="4" cols="50" aria-label="Avaliação Escrita"></textarea>
+                </label>
             </fieldset>
 
             <fieldset>
                 <legend>Seu nome (opcional)</legend>
-                <label for="nome"><input type="text" name="nome" id="nome"></label>
+                <label for="nome">
+                    <input type="text" name="nome" id="nome" aria-label="Seu nome">
+                </label>
             </fieldset>
 
             <input type="submit" value="Enviar Avaliação">

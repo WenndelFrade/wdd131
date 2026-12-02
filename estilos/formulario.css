@@ -97,10 +97,26 @@ input[type="submit"] {
 }
 
 .confirmacao {
+    max-width: 400px;
+    margin: 15px auto;
+    background-color: #e0e6ed;
+    padding: 20px;
+    border-radius: 5px;
     text-align: center;
-    margin-top: 20px;
     font-size: 1.2rem;
     color: #1B365D;
+}
+
+.confirmacao a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #1B365D;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 1rem;
 }
 
 @media (min-width: 600px) {
@@ -115,4 +131,9 @@ input[type="submit"] {
     header h1 {
         font-size: 1.8rem;
     }
+}
+
+.produto {
+    color: #1B365D;
+    font-weight: bold;
 }
