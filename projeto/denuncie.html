@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Cassio Santos">
+    <meta name="description" content="Formulário de denúncia de atos de xenofobia e discriminação, permitindo que as vítimas ou testemunhas relatem incidentes de forma anônima e segura.">
+    <title>Denuncie a Xenofobia</title>
+    <link rel="stylesheet" href="estilos/planejamentodosite.css">
+    <script src="scripts/planejamentodosite.js" defer></script>
+</head>
+<body>
+    <header>
+       <h1>Não à Xenofobia</h1>
+        <button id="menu-celular" aria-label="Abrir menu">&#9776;</button>
+        <nav>
+            <ul class="menu">
+                
+                <li><a href="planejamentodosite.html">Página Inicial</a></li>
+                <li><a href="entendendo.html">Entendendo o tema</a></li>
+                <li><a href="denuncie.html">Denuncie</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="denuncia-container">
+        <div class="denuncia-imagem">
+            <h2>Vamos combater juntos</h2>
+            <p>Diga não a discriminação. Faça sua denúncia de forma anônima e segura. Guarde todas as provas.</p>
+            <img src="imagens/denuncie-xenofobia.jpg" alt="maos que representam a diversidade e culturas.">
+        </div>
+        
+        <form method="GET" action="denuncia-site.html" class="formulario">
+
+
+            <fieldset>
+                <legend>Você foi vítima de xenofobia? <span class="obrigatorio">*</span></legend>
+                <label for="vitima-sim">
+                    <input type="radio" name="vitima" id="vitima-sim" value="sim" required> Sim
+                </label>
+                <label for="vitima-nao">
+                    <input type="radio" name="vitima" id="vitima-nao" value="nao" required> Não
+                </label>
+            </fieldset>
+            <fieldset>
+                <legend>Data do Incidente <span class="obrigatorio">*</span></legend>
+            <label for="data">
+            <input type="date" name="data" id="data" aria-label="Data do Incidente" required>
+            </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Onde ocorreu <span class="obrigatorio">*</span></legend>
+            <label for="local">
+            <input type="text" name="local" id="local" aria-label="Local do Incidente" required>
+            </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Canais de Denúncia</legend>
+                <h2>Quais canais você conhece? (Marque todos os que se aplicam)</h2>
+                <label for="Disque100"><input type="checkbox" name="disque100" value="sim" id="disque100"> Disque 100</label>
+                <label for="Boletim de Ocorrência"><input type="checkbox" name="boletim" value="sim" id="boletim"> Boletim de Ocorrência</label>
+                <label for="SaferNet"><input type="checkbox" name="safernet" value="sim" id="safernet"> SaferNet</label>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Denúncia Anônima</legend>
+                <label for="comentario">
+                    <textarea name="comentario" id="comentario" rows="4" cols="50" aria-label="Denúncia Anônima"></textarea>
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Seu nome (opcional)</legend>
+                <label for="nome">
+                    <input type="text" name="nome" id="nome" aria-label="Seu nome">
+                </label>
+            </fieldset>
+
+            <input type="submit" value="Enviar Denuncia">
+            
+        </form>
+        </div>
+    </main>
+    <footer>
+        <p>© <span id="anoatual"></span> Cassio Santos - Catalão, Goiás, Brasil</p>
+        <p id="ultimaModificacao"></p>
+    </footer>
+</body>
+</html>
