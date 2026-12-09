@@ -118,12 +118,17 @@ img {
 
 .hero-mapa img {
     width: 100%;
-    aspect-ratio: 4/3;
+    aspect-ratio: 16/9;
     object-fit: cover;
     height: auto;
     margin-top: 0;
     border-radius: 8px;
     display: block;
+}
+
+.hero-mapa img:last-child {
+    object-fit: contain;
+    background-color: #fff;
 }
 
 .hero-text, .cartao {
@@ -225,8 +230,7 @@ footer p {
     color: var(--cor-texto);
 }
 
-.formulario .obrigatorio,
-.formulario .produto {
+.formulario .obrigatorio{
     color: var(--cor-primaria);
     font-weight: bold;
 }
